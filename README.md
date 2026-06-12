@@ -71,14 +71,13 @@ A multi-tenant logistics platform designed for SMEs.
 
 **Highlights**
 
-- Designed modular backend architecture with workspace-based multi-tenancy and RBAC
-- Implemented end-to-end logistics workflows: RFQ, quotation, PO, dispatch, delivery tracking, and 3-way matching
-- Built audit logging, queue-based notification system, and file storage with signed URLs
-- Conducted load testing with k6 and set up monitoring using Prometheus + Grafana
+- Built core modules for authentication, RBAC, workspace-based tenant isolation, catalog, RFQ/quotation, and order management.
+- Implemented audit logging, health checks, secure file storage with MinIO signed URLs, and database backup with pg_dump/WAL.
+- Applied transactions and pessimistic locking for safe order status updates under concurrent access.
+- Conducted load testing with k6 and monitored system metrics using Prometheus/Grafana.
 
 <p>
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white" />
