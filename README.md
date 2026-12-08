@@ -2,17 +2,17 @@
 
 # Hi, I'm Quang Minh
 
-<sub><a href="https://wangming1389.github.io/">Quang Minh | Ideas into practice</a></sub>
-
 </div>
 
 ---
 
 ## About Me
 
-I'm a student at the **Faculty of Software Engineering**, **University of Information Technology (UIT - VNU-HCM)**.
+I'm a student at the Faculty of Software Engineering, University of Information Technology (UIT - VNU-HCM).
 
 I'm driven by a simple goal: turning ideas into reliable software that solves real-world problems. From designing and building applications to software testing and verifying system reliability, I enjoy crafting products that are not only functional, but also dependable and built to last.
+
+Link portfolio: https://wangming1389.github.io/
 
 ## Tech Stack
 
